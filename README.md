@@ -2,7 +2,6 @@
 
 A comprehensive full-stack web application for connecting job seekers with employers. Streamline the job application process with features for posting jobs, managing applications, and tracking placements.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Node](https://img.shields.io/badge/node-%3E%3D14.0.0-brightgreen)
 ![React](https://img.shields.io/badge/react-18.x-61dafb)
 
@@ -62,8 +61,8 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/job-portal.git
-cd job-portal
+git clone https://github.com/Ehteshamalihaidar/Job-Portal---MERN-Stack-Application.git
+cd Job-Portal---MERN-Stack-Application
 ```
 
 ### 2. Backend Setup
@@ -92,7 +91,6 @@ EMAIL_FROM=
 CLIENT_URL=http://localhost:3000
 
 NODE_ENV=development
-
 ```
 
 ### 3. Frontend Setup
@@ -103,6 +101,7 @@ Navigate to the client directory and install dependencies:
 cd ../client
 npm install
 ```
+
 Create a `.env` file in the `client` directory:
 
 ```env
@@ -118,7 +117,7 @@ The client is configured with a proxy to the backend server.
 Make sure MongoDB is running before starting the server:
 
 1. Open **MongoDB Compass** (installed with MongoDB Community Server)
-2. Connect to `localhost:27017`
+2. Connect to `127.0.0.1:27017`
 3. Ensure the connection is successful before proceeding
 
 ### Start Backend Server
@@ -142,37 +141,39 @@ The app will open in your browser at `http://localhost:3000`
 ## 📁 Project Structure
 
 ```
-job-portal/
+Job-Portal---MERN-Stack-Application/
+│
 ├── client/                          # React frontend
-│   ├── public/
+│   ├── node_modules/               # Frontend dependencies
+│   ├── public/                     # Public static files
 │   ├── src/
-│   │   ├── components/
-│   │   │   ├── admin/              # Admin dashboard components
-│   │   │   │   ├── Analytics/      # Analytics and reports
-│   │   │   │   ├── Announcements/  # Announcement management
-│   │   │   │   ├── BulkOperations/ # Bulk operations
-│   │   │   │   ├── Companies/      # Company management
-│   │   │   │   ├── Jobs/           # Job management
-│   │   │   │   ├── Reports/        # Report generation
-│   │   │   │   └── Students/       # Student management
-│   │   │   ├── common/             # Shared components (Navbar, Footer, etc.)
-│   │   │   └── student/            # Student dashboard components
+│   │   ├── components/             # React components
 │   │   ├── context/                # React Context (Auth)
 │   │   ├── pages/                  # Page components
 │   │   ├── styles/                 # CSS stylesheets
-│   │   └── utils/                  # Utility functions
-│   └── package.json
+│   │   ├── utils/                  # Utility functions
+│   │   ├── App.jsx                 # Main App component
+│   │   └── index.js                # Entry point
+│   ├── .env                        # Environment variables
+│   ├── package-lock.json           # Dependency lock file
+│   └── package.json                # Frontend dependencies
 │
-└── server/                          # Node.js backend
-    ├── config/                      # Database configuration
-    ├── controllers/                 # Business logic
-    ├── middleware/                  # Custom middleware
-    ├── models/                      # MongoDB schemas
-    ├── routes/                      # API routes
-    ├── uploads/                     # File uploads directory
-    ├── utils/                       # Helper functions
-    ├── server.js                    # Entry point
-    └── package.json
+├── server/                          # Node.js backend
+│   ├── config/                     # Database configuration
+│   ├── controllers/                # Business logic
+│   ├── middleware/                 # Custom middleware
+│   ├── models/                     # MongoDB schemas
+│   ├── node_modules/               # Backend dependencies
+│   ├── routes/                     # API routes
+│   ├── uploads/                    # File uploads directory
+│   ├── utils/                      # Helper functions
+│   ├── .env                        # Environment variables
+│   ├── package-lock.json           # Dependency lock file
+│   ├── package.json                # Backend dependencies
+│   └── server.js                   # Entry point
+│
+├── .gitignore                      # Git ignore file
+└── README.md                       # Project documentation
 ```
 
 ## 🔌 API Endpoints
@@ -237,7 +238,7 @@ job-portal/
 ## 🎯 Key Features Explained
 
 ### Role-Based Access Control
-The application supports two  user roles: Student and Admin. Each role has specific permissions and access to different features.
+The application supports two user roles: Student and Admin. Each role has specific permissions and access to different features.
 
 ### Job Application Workflow
 1. Students can browse and search for jobs

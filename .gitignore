@@ -1,0 +1,23 @@
+# Node Modules
+node_modules/
+*/node_modules/
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment Variables
+.env
+.env.*
+# Build Output
+/dist
+/build
+
+# Dependency directories
+/bower_components
+
+# IDE specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

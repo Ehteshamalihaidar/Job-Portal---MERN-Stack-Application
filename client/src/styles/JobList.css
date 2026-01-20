@@ -1,0 +1,63 @@
+.job-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.job-list-header {
+  margin-bottom: 30px;
+}
+
+.job-list-header h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.job-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.job-filters button {
+  padding: 10px 20px;
+  border: 2px solid #667eea;
+  background: white;
+  color: #667eea;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.job-filters button:hover {
+  background: #667eea;
+  color: white;
+}
+
+.job-filters button.active {
+  background: #667eea;
+  color: white;
+}
+
+.job-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.no-jobs {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.no-jobs p {
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .job-list-grid {
+    grid-template-columns: 1fr;
+  }
+}

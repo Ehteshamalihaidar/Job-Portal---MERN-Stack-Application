@@ -1,0 +1,119 @@
+.policy-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.policy-container h1 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #eee;
+}
+
+.policy-section {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.policy-section h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #667eea;
+}
+
+.policy-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.policy-section ul li {
+  padding: 10px 0;
+  color: #666;
+  padding-left: 25px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.policy-section ul li::before {
+  content: "✓";
+  color: #667eea;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.category-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border-left: 4px solid #667eea;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.category-card h3 {
+  font-size: 20px;
+  color: #667eea;
+  margin-bottom: 15px;
+}
+
+.category-card ul li::before {
+  content: "•";
+  color: #667eea;
+}
+
+.hierarchy-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+}
+
+.hierarchy-item {
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+  width: 200px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.hierarchy-item.low {
+  background: linear-gradient(135deg, #90caf9 0%, #64b5f6 100%);
+}
+
+.hierarchy-item.high {
+  background: linear-gradient(135deg, #f48fb1 0%, #f06292 100%);
+}
+
+.hierarchy-arrow {
+  font-size: 24px;
+  color: #667eea;
+}
+
+.hierarchy-note {
+  margin-top: 15px;
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .hierarchy-item {
+    width: 100%;
+  }
+}

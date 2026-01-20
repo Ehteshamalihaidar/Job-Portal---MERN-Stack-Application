@@ -1,23 +1,28 @@
-# Node Modules
+# Node modules
 node_modules/
 */node_modules/
-# Logs
-logs/
-*.log
-npm-debug.log*
 
-# Environment Variables
+# Environment files
 .env
 .env.*
-# Build Output
-/dist
-/build
 
-# Dependency directories
-/bower_components
+# Uploads / user files
+server/uploads/
 
-# IDE specific files
+# Logs
+logs/
+npm-debug.log*
+yarn-debug.log*
+
+# Build
+client/build/
+server/build/
+dist/
+
+# IDE
 .vscode/
 .idea/
+
+# OS
 .DS_Store
 Thumbs.db

@@ -1,0 +1,104 @@
+.job-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.job-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 15px;
+}
+
+.job-card-header h3 {
+  font-size: 20px;
+  color: #333;
+  margin: 0;
+}
+
+.job-badge {
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.job-badge.core {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.job-badge.dream {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.job-badge.marquee {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.job-badge.it-services {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.job-title {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.job-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.job-info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #666;
+  font-size: 14px;
+}
+
+.job-info-item svg {
+  color: #667eea;
+}
+
+.job-salary {
+  margin-bottom: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  color: #333;
+  font-size: 16px;
+}
+
+.job-view-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.job-view-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}

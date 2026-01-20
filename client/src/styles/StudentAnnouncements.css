@@ -1,0 +1,224 @@
+.student-announcements-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.student-announcements-container h1 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.no-announcements {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.no-announcements-icon {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.no-announcements h3 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.no-announcements p {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Announcements List */
+.announcements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.announcement-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  border-left: 4px solid transparent;
+}
+
+.announcement-card:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.announcement-card.pinned {
+  border-left-color: #f59e0b;
+  background: linear-gradient(to right, #fffbeb 0%, white 5%);
+}
+
+.pin-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #f59e0b;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  z-index: 10;
+}
+
+.announcement-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  gap: 15px;
+  padding-right: 110px; 
+}
+
+.announcement-header h2 {
+  font-size: 22px;
+  color: #333;
+  margin: 0;
+  flex: 1;
+}
+
+.priority-badge {
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .announcement-header {
+    flex-direction: column;
+    gap: 10px;
+    padding-right: 0;
+  }
+
+  .pin-badge {
+    position: static;
+    display: inline-flex;
+    margin-bottom: 10px;
+    align-self: flex-start;
+  }
+
+  .priority-badge {
+    align-self: flex-start;
+  }
+}
+
+.priority-low {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.priority-medium {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.priority-high {
+  background: #ffebee;
+  color: #d32f2f;
+}
+
+.announcement-content {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.announcement-content p {
+  margin-bottom: 10px;
+}
+
+.announcement-content ul,
+.announcement-content ol {
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+.announcement-content strong {
+  color: #333;
+  font-weight: 600;
+}
+
+.announcement-footer {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 15px;
+}
+
+.announcement-meta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.date,
+.scheduled {
+  font-size: 14px;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.scheduled {
+  color: #f57c00;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .student-announcements-container {
+    padding: 15px;
+  }
+
+  .student-announcements-container h1 {
+    font-size: 24px;
+  }
+
+  .announcement-card {
+    padding: 20px;
+  }
+
+  .announcement-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .pin-badge {
+    position: static;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+
+  .announcement-meta {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}

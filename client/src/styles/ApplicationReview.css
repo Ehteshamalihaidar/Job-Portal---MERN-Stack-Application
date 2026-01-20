@@ -1,0 +1,232 @@
+.application-review-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.job-info-header {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.job-info-header h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.job-info-header p {
+  color: #666;
+  font-size: 16px;
+}
+
+.applications-table {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.applications-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.applications-table th {
+  text-align: left;
+  padding: 15px;
+  background: #f8f9fa;
+  color: #333;
+  font-weight: 600;
+  border-bottom: 2px solid #eee;
+}
+
+.applications-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: #666;
+}
+
+.applications-table tr:hover {
+  background: #f8f9fa;
+}
+
+.status-select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.status-badge.status-applied {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.status-badge.status-under-review {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.status-badge.status-shortlisted {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.status-badge.status-rejected {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.status-badge.status-selected {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-badge.status-offer-extended {
+  background: #e0f2f1;
+  color: #00695c;
+}
+
+@media (max-width: 768px) {
+  .applications-table {
+    overflow-x: scroll;
+  }
+}
+
+.btn-download-resume {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.btn-download-resume:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+}
+
+.no-resume {
+  color: #999;
+  font-size: 13px;
+}
+
+.resume-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-icon-action {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.btn-view {
+  background: #667eea;
+}
+
+.btn-view:hover {
+  background: #5568d3;
+}
+
+.btn-download {
+  background: #28a745;
+  padding: 6px 8px;
+}
+
+.btn-download:hover {
+  background: #218838;
+}
+
+.text-center {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+}
+
+.resume-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-resume-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  color: white;
+  white-space: nowrap;
+}
+
+.btn-view-resume {
+  background: #667eea;
+}
+
+.btn-view-resume:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(102, 126, 234, 0.3);
+}
+
+.btn-download-resume {
+  background: #28a745;
+  padding: 8px 10px;
+}
+
+.btn-download-resume:hover {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+.no-resume {
+  color: #999;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.text-center {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+  font-size: 16px;
+}
+
+.btn-resume-action svg {
+  width: 14px;
+  height: 14px;
+}

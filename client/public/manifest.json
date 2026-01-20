@@ -1,0 +1,25 @@
+{
+  "short_name": "Job Portal",
+  "name": "Job Portal - Campus Placements",
+  "icons": [
+    {
+      "src": "job.png",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "job.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "job.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#667eea",
+  "background_color": "#ffffff"
+}
